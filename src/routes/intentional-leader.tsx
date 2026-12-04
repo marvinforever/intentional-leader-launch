@@ -7,7 +7,7 @@ import { usePageAnalytics, trackEvent } from "@/hooks/use-analytics";
 
 const TITLE = "Intentional Leader | The Momentum Company";
 const DESCRIPTION =
-  "The place to learn what it takes to lead with greater intention. Built on 250+ episodes of The Intentional Leader Podcast. Up to 8 leaders per company. Next class starts January 7, 2027.";
+  "The place to learn what it takes to lead with greater intention. Built on 250+ episodes of The Intentional Leader Podcast. Unlimited leaders, one price, a full year. Next class starts January 7, 2027.";
 const BOOKING_URL = "https://api.leadconnectorhq.com/widget/booking/UbCJCIeu4SNTUChma1tF";
 
 export const Route = createFileRoute("/intentional-leader")({
