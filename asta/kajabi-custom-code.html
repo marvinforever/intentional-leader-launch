@@ -104,6 +104,11 @@ html,body{background:#0a0a0a!important;overflow-x:hidden}
 .asta-root{width:100vw;position:relative;left:50%;margin-left:-50vw}
 .asta-root h1,.asta-root h2,.asta-root h3,.asta-root h4,.asta-root p{font-family:Montserrat,Helvetica,Arial,sans-serif}
 .asta-root .formbox h2{color:#111}
+</style><style>
+.asta-root h1{color:#fff!important}.asta-root h1 span{color:#D4AF37!important}
+.kj-form *{max-width:none!important}
+.kj-form .kj-hide{display:none!important}
+.kj-form input[type=text],.kj-form input[type=email]{width:100%!important}
 </style><div class="asta-root">
 <div class="topbar"></div>
 <div class="wrap">
@@ -166,4 +171,13 @@ html,body{background:#0a0a0a!important;overflow-x:hidden}
   </section>
 </div>
 <footer><div class="wrap"><span>THE MOMENTUM COMPANY</span><span>UNIFICATION LEADS TO MULTIPLICATION</span></div></footer>
-</div>
+</div><script>
+(function(){var n=0,t=setInterval(function(){n++;var f=document.querySelector('.kj-form form');if(!f){if(n>60)clearInterval(t);return}clearInterval(t);
+var first=f.querySelector('input[type=text],input[type=email]');
+f.querySelectorAll('h1,h2,h3,h4,h5,h6,p').forEach(function(e){if(first&&(e.compareDocumentPosition(first)&Node.DOCUMENT_POSITION_FOLLOWING))e.classList.add('kj-hide')});
+var q=f.querySelector('[name="form_submission[custom_38]"]');if(q){var ta=document.createElement('textarea');ta.name=q.name;ta.id=q.id;ta.className=q.className;ta.placeholder='Your question for Keri, Martha or Mark';ta.rows=4;q.parentNode.replaceChild(ta,q)}
+var nm=f.querySelector('[name="form_submission[name]"]');if(nm)nm.placeholder='Your name';
+var co=f.querySelector('[name="form_submission[custom_31]"]');if(co)co.placeholder='Company';
+f.querySelectorAll('[type=submit],button').forEach(function(b){if(b.tagName=='INPUT')b.value='SEND IT IN';else b.textContent='SEND IT IN'});
+},150)})();
+</script>
